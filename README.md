@@ -15,7 +15,7 @@
 `pip install -r requirements.txt`
 
 ## Uso
-`python download_mp3.py`
+`python converter.py`
 
 Pega el link de YouTube y se descargará en MP3.
 
